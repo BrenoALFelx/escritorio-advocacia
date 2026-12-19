@@ -1,6 +1,6 @@
 # Escritório de Advocacia
 
-Sistema em Java para um escritório de advocacia controlar processos, clientes, audiências e despesas. Projeto final individual da disciplina de Programação Orientada a Objetos do curso de Engenharia de Computação da UFCIRJ (antigo CEFET/RJ), em Petrópolis.
+Sistema em Java para um escritório de advocacia controlar processos, clientes, audiências e despesas. Projeto final da disciplina de Programação Orientada a Objetos do curso de Engenharia de Computação da UFCIRJ (antigo CEFET/RJ), em Petrópolis.
 
 Foi feito em **Java puro**, com telas em Swing e sem nenhuma biblioteca externa.
 
@@ -96,6 +96,12 @@ java -cp bin processo.SistemaTest
 ```
 
 Os dados cadastrados são guardados antes do teste e devolvidos no final.
+
+## Autoria e uso de IA
+
+- **Base do professor:** a disciplina forneceu o cadastro de tribunal completo, em todas as camadas, além das classes `MainController`, `Serializer`, `MenuView` e `Main`. O resto do sistema segue esse modelo.
+- **IA:** as demais classes e os testes foram escritos com o Claude, da Anthropic. O professor permite o uso de IA, desde que o aluno domine o código.
+- **Meu papel:** levei as dúvidas de requisitos ao professor, decidi o que entraria no sistema, testei as versões e estudei o código para explicá-lo.
 
 ## Limitações
 
